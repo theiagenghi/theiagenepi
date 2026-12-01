@@ -14,7 +14,7 @@ on:
       nextclade_version:
         description: "Nextclade version to test"
         required: true
-        default: "3.23.0"
+        default: "3.29.1"
   pull_request:
     paths:
       - "src/backend/aspen/workflows/nextclade/**"
@@ -26,7 +26,7 @@ on:
 
 env:
   # Default when triggered by pull_request (workflow_dispatch overrides below).
-  NEXTCLADE_VERSION: "3.23.0"
+  NEXTCLADE_VERSION: "3.29.1"
 
 jobs:
   # ---------------------------------------------------------------------------
